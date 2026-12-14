@@ -282,6 +282,7 @@ function initEnrollmentForm() {
       try {
         const timeoutPromise = new Promise(resolve => setTimeout(resolve, 2500));
         const fetchPromise = fetch('/api/subscribe', {
+          keepalive: true,
           method: 'POST',
           headers: {
             'Content-Type': 'application/json'
